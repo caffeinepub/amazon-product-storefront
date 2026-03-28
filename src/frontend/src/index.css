@@ -1,0 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+    /* Page background: very light cool blue-gray */
+    --background: 0.968 0.008 240;
+    /* White surfaces */
+    --card: 1 0 0;
+    --card-foreground: 0.175 0.012 258;
+    --popover: 1 0 0;
+    --popover-foreground: 0.175 0.012 258;
+    /* Primary text: near-black charcoal */
+    --foreground: 0.175 0.012 258;
+    /* Primary button: dark charcoal */
+    --primary: 0.235 0.015 258;
+    --primary-foreground: 0.985 0 0;
+    /* Secondary */
+    --secondary: 0.945 0.008 240;
+    --secondary-foreground: 0.235 0.015 258;
+    /* Muted */
+    --muted: 0.945 0.008 240;
+    --muted-foreground: 0.52 0.018 250;
+    /* Accent: warm orange */
+    --accent: 0.655 0.148 50;
+    --accent-foreground: 1 0 0;
+    /* Destructive */
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    /* Borders */
+    --border: 0.912 0.006 240;
+    --input: 0.912 0.006 240;
+    --ring: 0.655 0.148 50;
+    /* Orange CTA */
+    --orange: 0.655 0.148 50;
+    --orange-hover: 0.605 0.158 46;
+    /* Stars */
+    --star: 0.84 0.17 85;
+    /* Chip selected */
+    --chip-active: 0.235 0.015 258;
+    --chart-1: 0.646 0.222 41.116;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 1 0 0;
+    --sidebar-foreground: 0.175 0.012 258;
+    --sidebar-primary: 0.235 0.015 258;
+    --sidebar-primary-foreground: 0.985 0 0;
+    --sidebar-accent: 0.945 0.008 240;
+    --sidebar-accent-foreground: 0.235 0.015 258;
+    --sidebar-border: 0.912 0.006 240;
+    --sidebar-ring: 0.655 0.148 50;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: "Plus Jakarta Sans", sans-serif;
+  }
+}
